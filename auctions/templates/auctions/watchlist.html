@@ -1,0 +1,23 @@
+{%extends "auctions/layout.html"%}
+{%load static%}
+
+{% block extra_css %}
+<link rel="stylesheet" type="text/css" href="{% static 'auctions/watchlist.css' %}">
+{% endblock %}
+
+{%block body%}
+<div class="watchlist-page">
+    <h2>My Watchlist</h2><br>
+
+    {%if listings%}
+    <ul>
+        {%for listing in listings%}
+            <li><a href="{%url 'listing_page' listing.id%}">{{listing.title}}</a></li>
+        {%endfor%}
+    </ul>
+    {%else%}
+    <p>Your Watchlist is Empty</p>
+    {%endif%}
+
+</div>
+{%endblock%}

@@ -1,0 +1,242 @@
+/* ---------- إعدادات عامة للصفحة ---------- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f7fa;
+    color: #333;
+    padding: 20px;
+    margin: 0;
+}
+
+/* ---------- العناوين ---------- */
+h1, h2, h3, h4, h5 {
+    text-align: center;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+/* ---------- الروابط في h1 ---------- */
+h1 > a {
+    color: #222;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+h1 > a:hover {
+    color: #007bff;
+}
+
+/* ---------- شريط القوائم الرئيسي (Auctions bar) أصغر ---------- */
+.nav {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 4px 0;      /* أقل من قبل */
+    margin: 0 0;       /* أقل من قبل */
+    background-color: #f5f5f5;
+    border-radius: 6px;
+}
+.nav-item {
+    margin: 0 6px;       /* تقليل المسافة بين العناصر */
+}
+.nav-link {
+    text-decoration: none;
+    color: #4b4b8d;
+    font-weight: 500;
+    font-size: 0.85rem;  /* تصغير الخط */
+    padding: 2px 6px;    /* تصغير padding */
+    transition: color 0.3s ease, transform 0.2s ease;
+}
+.nav-link:hover {
+    color: #007bff;
+    transform: scale(1.05);
+}
+
+/* ---------- الأزرار ---------- */
+button {
+    border-radius: 8px;
+    padding: 10px 18px;
+    font-weight: 500;
+    cursor: pointer;
+    border: none;
+    transition: all 0.3s ease;
+    background-color: #007bff;
+    color: white;
+}
+button:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+/* زر إغلاق المزاد */
+button[name="close_auction"] {
+    background-color: #dc3545;
+    margin: 10px;
+}
+button[name="close_auction"]:hover {
+    background-color: #b02a37;
+}
+
+/* ---------- النماذج (Forms) ---------- */
+form {
+    max-width: 450px;
+    margin: 5px auto;
+    background-color: #fff;
+    padding: 25px 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+    text-align: center;
+}
+input[type="text"], input[type="password"], input[type="email"], input[type="number"], textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+}
+input:focus, textarea:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 8px rgba(0,123,255,0.3);
+}
+
+/* ---------- الرسائل ---------- */
+div.message {
+    max-width: 400px;
+    margin: 15px auto;
+    padding: 12px;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: 500;
+}
+div.message.error {
+    background-color: #fde2e1;
+    color: #c82333;
+}
+div.message.success {
+    background-color: #e2f7e1;
+    color: #155724;
+}
+
+/* ---------- البطاقات والـ Listings ---------- */
+ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+ul li {
+    background-color: #fff;
+    border-radius: 12px;
+    padding: 12px;
+    width: 220px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+}
+ul li:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+    background-color: #f0f4ff;
+}
+ul li h3 {
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+ul li h3 a {
+    color: #333;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+ul li h3 a:hover {
+    color: #007bff;
+}
+ul li p, ul li li {
+    font-size: 0.9rem;
+    color: #555;
+}
+ul li img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    transition: transform 0.3s ease;
+}
+ul li img:hover {
+    transform: scale(1.05);
+}
+
+/* ---------- الرسائل الخاصة بعدم وجود عناصر ---------- */
+ul li:empty {
+    text-align: center;
+    font-size: 1.1rem;
+    color: #888;
+    margin-top: 40px;
+}
+
+/* ---------- تحسين مظهر Login & Register ---------- */
+.login-container, .register-container {
+    max-width: 450px;
+    margin: 50px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+    background-color: #fff;
+    text-align: center;
+}
+.login-container h2, .register-container h2 {
+    margin-bottom: 20px;
+    font-weight: 600;
+    color: #333;
+}
+.input-field {
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    transition: all 0.3s ease;
+}
+.input-field:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 8px rgba(0,123,255,0.3);
+}
+.btn-login, .btn-register {
+    width: 100%;
+    padding: 12px;
+    font-weight: 500;
+    border-radius: 8px;
+    color: white !important;
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+.btn-login { background-color: #007bff; }
+.btn-login:hover { background-color: #0056b3; transform: translateY(-2px); }
+.btn-register { background-color: #28a745; }
+.btn-register:hover { background-color: #218838; transform: translateY(-2px); }
+.login-link a, .register-link a { color: #007bff; text-decoration: none; transition: color 0.3s ease; }
+.login-link a:hover, .register-link a:hover { color: #0056b3; }
+
+/* ---------- رسائل Django messages في شكل قائمة ---------- */
+ul.messages {
+    max-width: 400px;
+    margin: 10px auto;
+    padding: 0;
+    list-style: none;
+}
+ul.messages li {
+    padding: 10px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+ul.messages li.success {
+    background-color: #d4edda;
+    color: #155724;
+}
+ul.messages li.error {
+    background-color: #f8d7da;
+    color: #721c24;
+}

@@ -1,0 +1,29 @@
+{% extends "auctions/layout.html" %}
+{% load static %}
+
+{% block body %}
+<h2>Active Listings</h2>
+
+<ul>
+    {% for listing in listings %}
+        <li>
+            {% if listing.image %}
+                <a href="{% url 'listing_page' listing.id %}">
+                    <img src="{{ listing.image }}" alt="{{ listing.title }}">
+                </a>
+            {% endif %}
+            
+            <h3>
+                <a href="{% url 'listing_page' listing.id %}">{{ listing.title }}</a>
+            </h3>
+            
+            <p>{{ listing.description|truncatewords:20 }}</p>
+            
+            <p><strong>Created by:</strong> {{ listing.created_by.username }}</p>
+            <p><strong>Starting Bid:</strong> ${{ listing.starting_bid }}</p>
+        </li>
+    {% empty %}
+        <li>No active listings available.</li>
+    {% endfor %}
+</ul>
+{% endblock %}

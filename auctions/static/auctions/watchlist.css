@@ -1,0 +1,58 @@
+/* --- العنوان --- */
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: 600;
+    color: #333;
+}
+
+/* --- القائمة العامة --- */
+ul {
+    padding: 0;
+    margin: 0 auto;
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px; /* مسافة بين البطاقات */
+    max-width: 1000px;
+}
+
+/* --- كل عنصر في القائمة كـ بطاقة --- */
+ul li {
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    padding: 15px;
+    width: 220px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* --- تأثير التحويم على البطاقة --- */
+ul li:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}
+
+/* --- روابط البطاقة --- */
+ul li a {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1.1rem;
+    display: block;
+    margin-bottom: 10px;
+}
+
+ul li a:hover {
+    color: #0056b3;
+}
+
+/* --- رسالة عند عدم وجود عناصر --- */
+p {
+    text-align: center;
+    font-size: 1.1rem;
+    color: #666;
+    margin-top: 40px;
+}
